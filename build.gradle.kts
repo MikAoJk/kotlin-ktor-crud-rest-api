@@ -14,7 +14,7 @@ val postgresVersion = "42.7.15"
 
 
 plugins {
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("application")
 }
 
